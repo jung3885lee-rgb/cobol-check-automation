@@ -22,3 +22,4 @@ jobs:
         # Here we'll add our commands to run cobolcheck
         echo "Running COBOL Check"
         # Add actual cobolcheck commands here
+ 
